@@ -9,3 +9,15 @@ Network Table
 | 140 | STULAB2|35|10.4.12.64|/26|10.4.12.65| 
 | 200 | StuWireless|900|10.4.0.0|/22|10.4.0.1| 
 | 210 | FS Wireless|650|10.4.4.0|/22|10.4.4.1| 
+
+
+# Commands Used:
+* enable - start editing goes from > to #
+* config - Go into config mode(appears next to colon)
+* interface range FastEthernet 0/x-y - config ports (switches to config-if-range)(If VLAN Doesnt exist it adds auto)
+* switchport access vlan x -adds vlan to port
+* ip routing (makes routing a thing on core switch)
+* interface vlan XXX
+* ip address _router IP for VLAN_  _Subnet_
+
+Used the GUI to set Trunk ports
