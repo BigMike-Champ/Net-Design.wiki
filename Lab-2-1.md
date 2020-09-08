@@ -20,4 +20,4 @@ Network Table
 * interface vlan XXX
 * ip address _router IP for VLAN_  _Subnet_
 
-Used the GUI to set Trunk ports
+Used the GUI to set Trunk ports. Had to check the box with the numbers to ensure all VLANS included in access to Trunk. 
