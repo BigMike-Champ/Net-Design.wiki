@@ -33,7 +33,7 @@ Network Table
 * (config)#interface range FastEthernet 0/x-y - config ports (switches to config-if-range)(If VLAN Doesnt exist it adds auto)
 * (config-if-range)#switchport access vlan x
 
-#Set Trunk Ports:
+# Set Trunk Ports:
 * (config-if-range)#switchport trunk vlan x
 
 # MultiLayer Switch routing
